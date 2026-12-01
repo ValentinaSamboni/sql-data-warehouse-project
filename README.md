@@ -5,7 +5,7 @@ This project demonstrates a comprehensive data warehousing and analytics solutio
 that highlights industry best practices in data engineering and analytics.
 
 ---
-##📖 Project Overview
+## 📖 Project Overview
 This project involves:
 1. **Data Architecture:** Designing a modern data warehouse using Medallion Architecture **Bronze, Silver** and **Gold** layers.
 2. **ETL Pipelines:** Extracting, transforming and loading data from source systems into the warehouse.
