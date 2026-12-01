@@ -44,7 +44,7 @@ The Gold Layer is a business-level data representation structured to support ana
 
 ---
 
-**2. gold.facts_sales**
+**3. gold.facts_sales**
 - **Purpose:** Stored transactional sales data for analytical purposes
 - **Columns:**
 
