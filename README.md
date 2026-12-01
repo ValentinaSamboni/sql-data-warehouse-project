@@ -1,7 +1,7 @@
 # sql-data-warehouse-project
 
-Welcome to the **Data Warehouse ands Analytics Project** repository! 🚀
-This project demostrates a comprenhensive dara warehousing and analytics solution, from building a data warehouse to generating actionable insights. Designed as a portafolio project
+Welcome to the **Data Warehouse and Analytics Project** repository! 🚀
+This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. Designed as a portfolio project
 that highlights industry best practices in data engineering and analytics.
 
 ---
@@ -12,7 +12,7 @@ This project involves:
 3. **Data Modeling:** Developing facts and dimension tables for analytical queries.
 4. **Analytical & Reporting:** Creating SQL-based reports and dashboards for actionable insights.
 
-🎯 This repository in an excellent resource for professionals and students looking to showcase expertice in:
+🎯 This repository in an excellent resource for professionals and students looking to showcase expertise in:
 - SQL Development
 - Data Architect
 - Data Engineering
@@ -42,11 +42,11 @@ Everything is free!!
 Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
 
 #### Specifications
-- **Data Sources**: Import data from two source systems (ERP and CRM) provided as CVS files.
+- **Data Sources**: Import data from two source systems (ERP and CRM) provided as CSV files.
 - **Data Quality**: Cleanse and resolve data quality issues prior to analysis.
-- **Integration**: Combine both sources into a single, user-friendly data model designed for analitical queries.
+- **Integration**: Combine both sources into a single, user-friendly data model designed for analytical queries.
 - **Scope**: Focus on the layer dataset only; historization of data is not required.
-- ** Documentation **: Provide clear documentation of the data model to support both businedd stakeholders and analytics teams.
+- ** Documentation **: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
 
 ### BI: Analytics & Reporting (Data Analytics)
 
@@ -64,9 +64,39 @@ For more details, refer to docs/requiremnts.md
 ## 🏗️ Data Architecture
 
 The data architecture for this project follows  Medallion Architecture **Bronze, Silver** and **Gold** layers.
-![Architecture](docs/Architecture.png)
----
 
+![Architecture](docs/Architecture.png)
+
+1. **Bronze Layer:** Stores raw data as-is from the source system. Data is ingested from CSV Files into a SQL Server Database.
+2. **Silver Layer:** This layer includes data cleansing, standardization and normalization processes to prepare data for analysis.
+3. **Gold Layer:** Houses business-ready data modeled into a star schema required for reporting and analytics.
+---
+## 📂 Repository Structure
+```
+data-warehouse-project/
+│
+├── datasets/                  # Raw source data (CSV files)
+│   ├── source_crm/               # CRM system data
+│   └── source_erp/               # ERP system data
+│
+├── docs/                         # Architecture diagrams and documentation
+│   ├── data_architecture.drawio  # Draw.io file shows the project's architecture
+│   ├── data_flow.drawio          # Draw.io file shows the flow diagram
+│   ├── data_catalog.md           # Catalog of the datasets, including field descriptions and metadata
+│   └── data_models.drawio        # Draw.io file for data models (star schema)
+│
+├── scripts/                      # SQL scripts for ETL
+│   ├── bronze/                   # Load raw data
+│   ├── silver/                   # Clean and standardize data
+│   └── gold/                     # Build star schema (views)
+│
+├── tests/                        # Data quality checks
+│
+├── README.md                     # Project overview
+├── LICENSE
+├── .gitignore
+└── requirements.txt
+```
 
 ## 🛡️License
 This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
