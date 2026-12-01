@@ -62,7 +62,11 @@ For more details, refer to docs/requiremnts.md
 
 ---
 ## 🏗️ Data Architecture
+
+The data architecture for this project follows  Medallion Architecture **Bronze, Silver** and **Gold** layers.
+![Architecture](docs/Architecture.png)
 ---
+
 
 ## 🛡️License
 This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
