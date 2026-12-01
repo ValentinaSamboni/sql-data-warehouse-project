@@ -73,7 +73,7 @@ The data architecture for this project follows  Medallion Architecture **Bronze,
 ---
 ## 📂 Repository Structure
 ```
-data-warehouse-project/
+sql-data-warehouse-project/
 │
 ├── datasets/                  # Raw source data (CSV files)
 │   ├── source_crm/               # CRM system data
